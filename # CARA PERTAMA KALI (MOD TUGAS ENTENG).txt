@@ -1,0 +1,40 @@
+# INSTALASI LOKAL #
+
+1. Install XAMPP (PHP 8)
+-------------------------
+- Unduh XAMPP dari situs resmi:
+  https://www.apachefriends.org/index.html
+- Pilih versi XAMPP yang mendukung PHP 8.x
+- Install XAMPP seperti biasa (gunakan lokasi default: C:\xampp)
+- Jalankan XAMPP Control Panel, lalu klik "Start" untuk Apache dan MySQL
+
+2. Salin Folder Aplikasi ke htdocs
+----------------------------------
+- Ekstrak semua bahan bahan
+- Taruh di folder htdocs misalnya "cbttka"
+  C:\xampp\htdocs\cbttka
+- EDIT File C:\xampp\htdocs\cbttka\koneksi\koneksi.php
+  masukkan detail sesuai dengan database yang sudah dimiliki. misalnya menjadi
+  $koneksi = mysqli_connect('localhost', 'root', '', 'cbttka')
+  dengan aturan (namahost, username, password, namadatabase)
+
+3. Buat Database
+-  Buat database 'cbttka'
+-  import database cbttka.sql yang ada di folder C:\xampp\htdocs\cbttka\db
+
+4. Akses Aplikasi
+-----------------
+- Gunakan browser dan buka:
+  http://localhost/cbttka
+
+5. Gunakan Username | Password berikut
+
+# Admin akses melalui http://localhost:8080/cbttka/admin
+admin123 | admin123
+admincbt | admincbt
+
+# Pengawas akses melalui http://localhost:8080/cbttka/pengawas
+pengawas1 | pengawas1
+
+# Siswa akses melalui http://localhost:8080/cbttka/siswa
+siswa1 | siswa1
